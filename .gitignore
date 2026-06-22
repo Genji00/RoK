@@ -1,0 +1,15 @@
+# Credentials and output — never commit.
+accounts/
+scans/
+
+# Internal testing / scratch tools (not part of the handoff).
+_probe_*.py
+_scratch*.py
+*_test_local.py
+test_account.json
+
+# Python runtime.
+__pycache__/
+*.pyc
+.venv/
+venv/
